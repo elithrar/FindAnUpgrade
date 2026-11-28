@@ -73,6 +73,7 @@ class CompleteCatalogTests(unittest.TestCase):
             {
                 79677,
                 79946,
+                82084,
                 89013,
                 91608,
                 92914,
@@ -91,6 +92,7 @@ class CompleteCatalogTests(unittest.TestCase):
                 94829,
                 94841,
                 94842,
+                94843,
                 94857,
                 94877,
                 94879,
@@ -98,15 +100,24 @@ class CompleteCatalogTests(unittest.TestCase):
                 94885,
                 94886,
                 94887,
+                94888,
+                94889,
                 94890,
                 94907,
                 94923,
                 94924,
                 94925,
                 94926,
+                94927,
+                94928,
                 94931,
                 94961,
+                94963,
                 94981,
+                94982,
+                94983,
+                94984,
+                94992,
                 94999,
                 95059,
                 95064,
@@ -114,15 +125,21 @@ class CompleteCatalogTests(unittest.TestCase):
                 95119,
                 95120,
                 95121,
+                95122,
                 95123,
                 95144,
                 95156,
                 95184,
                 95219,
                 95254,
+                95260,
                 95261,
+                95267,
                 95288,
                 95293,
+                95295,
+                95296,
+                95312,
                 95315,
                 95321,
                 95325,
@@ -132,15 +149,19 @@ class CompleteCatalogTests(unittest.TestCase):
                 95426,
                 95561,
                 95603,
+                95615,
                 95642,
                 95643,
                 95789,
                 95791,
+                95792,
                 95799,
                 95912,
+                95913,
                 95934,
                 95943,
                 95951,
+                95961,
                 95975,
                 95982,
                 95983,
@@ -150,8 +171,10 @@ class CompleteCatalogTests(unittest.TestCase):
                 95991,
                 96009,
                 96010,
+                96015,
                 96063,
                 96081,
+                96084,
                 96085,
                 96125,
                 96438,
@@ -439,8 +462,8 @@ class CompleteCatalogTests(unittest.TestCase):
         self.assertTrue(ancient["eligibilityUnknown"])
         for key in ("faction", "locations", "classTokens", "rewardValues"):
             self.assertNotIn(key, ancient)
-        self.assertEqual(report["counts"]["reviewedWebsiteIdentities"], 97)
-        self.assertEqual(len(after), 5769)
+        self.assertEqual(report["counts"]["reviewedWebsiteIdentities"], 120)
+        self.assertEqual(len(after), 5792)
         noise = after[97405]
         self.assertEqual(
             (noise["title"], noise["level"], noise["minimum"], noise["confirmation"]),
@@ -487,7 +510,7 @@ class CompleteCatalogTests(unittest.TestCase):
         ):
             prior, _ = build_complete(ROOT)
         previous_rows = {q["id"]: q for q in prior["quests"] if q["id"] != 97405}
-        self.assertEqual(len(previous_rows), 5768)
+        self.assertEqual(len(previous_rows), 5791)
         self.assertEqual(
             {qid: row for qid, row in after.items() if qid != 97405}, previous_rows
         )

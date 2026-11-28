@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "targetBuild": "1.60.1.70374",
-  "sourceRevision": "public-forever-2026-10-15+quest-website-2026-11-27",
+  "sourceRevision": "public-forever-2026-10-15+quest-website-2026-11-28",
   "quests": [
     {
       "id": 1,
@@ -269463,6 +269463,40 @@
       }
     },
     {
+      "id": 82084,
+      "items": [
+        {
+          "itemID": 221344,
+          "name": "Personal Spellbook",
+          "quantity": 1,
+          "group": "guaranteed",
+          "slot": 1
+        }
+      ],
+      "itemState": "published",
+      "confirmation": "unconfirmed",
+      "title": "A Lesson in Literacy",
+      "level": 45,
+      "minimum": 42,
+      "itemGroupStates": {
+        "guaranteed": "published",
+        "choice": "unknown"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "published",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
       "title": "Greater Friend of the Library",
       "minimum": 35,
       "eligibilityUnknown": true,
@@ -292818,6 +292852,32 @@
       }
     },
     {
+      "id": 94843,
+      "items": [],
+      "itemState": "unknown",
+      "confirmation": "unconfirmed",
+      "title": "From Seed to Sprout",
+      "level": 38,
+      "minimum": 36,
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "unknown",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
       "id": 94857,
       "items": [],
       "itemState": "unknown",
@@ -293217,6 +293277,58 @@
       "title": "Saving Marshal Ryan",
       "level": 47,
       "minimum": 36,
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "unknown",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
+      "id": 94888,
+      "items": [],
+      "itemState": "unknown",
+      "confirmation": "unconfirmed",
+      "title": "No Soldier Left Behind",
+      "level": 44,
+      "minimum": 38,
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "unknown",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
+      "id": 94889,
+      "items": [],
+      "itemState": "unknown",
+      "confirmation": "unconfirmed",
+      "title": "Carving a Path",
+      "level": 44,
+      "minimum": 38,
       "recordedCategory": {
         "sourceZoneID": 16591,
         "name": "Riverglades"
@@ -293739,6 +293851,84 @@
       }
     },
     {
+      "id": 94927,
+      "items": [
+        {
+          "itemID": 275025,
+          "name": "Dunston's Ogre Duster",
+          "quantity": 1,
+          "group": "choice",
+          "slot": 1
+        },
+        {
+          "itemID": 275023,
+          "name": "Bolder'ok Loincloth",
+          "quantity": 1,
+          "group": "choice",
+          "slot": 2
+        },
+        {
+          "itemID": 275021,
+          "name": "Prisoner Handwraps",
+          "quantity": 1,
+          "group": "choice",
+          "slot": 3
+        }
+      ],
+      "itemState": "published",
+      "confirmation": "unconfirmed",
+      "title": "Dunston Checks Out",
+      "level": 44,
+      "minimum": 38,
+      "itemGroupStates": {
+        "guaranteed": "unknown",
+        "choice": "published"
+      },
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "published",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
+      "id": 94928,
+      "items": [],
+      "itemState": "unknown",
+      "confirmation": "unconfirmed",
+      "title": "A Few Furs for Friz",
+      "level": 39,
+      "minimum": 36,
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "unknown",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
       "id": 94931,
       "items": [],
       "itemState": "unknown",
@@ -293901,6 +294091,32 @@
       }
     },
     {
+      "id": 94963,
+      "items": [],
+      "itemState": "unknown",
+      "confirmation": "unconfirmed",
+      "title": "Biting the Hand",
+      "level": 40,
+      "minimum": 36,
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "unknown",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
       "title": "Taming the Beast",
       "minimum": 10,
       "classTokens": [
@@ -294033,6 +294249,143 @@
       "eligibilityUnknown": true,
       "fieldStates": {
         "items": "published",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
+      "id": 94982,
+      "items": [
+        {
+          "itemID": 279852,
+          "name": "Rock on Stick",
+          "quantity": 1,
+          "group": "choice",
+          "slot": 1
+        },
+        {
+          "itemID": 279853,
+          "name": "Stick No Rock",
+          "quantity": 1,
+          "group": "choice",
+          "slot": 2
+        },
+        {
+          "itemID": 279480,
+          "name": "Bigger Rock on Bigger Stick",
+          "quantity": 1,
+          "group": "choice",
+          "slot": 3
+        }
+      ],
+      "itemState": "published",
+      "confirmation": "unconfirmed",
+      "title": "Eye of Mugg",
+      "level": 45,
+      "minimum": 40,
+      "itemGroupStates": {
+        "guaranteed": "unknown",
+        "choice": "published"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "published",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
+      "id": 94983,
+      "items": [],
+      "itemState": "unknown",
+      "confirmation": "unconfirmed",
+      "title": "Twilight Mementos",
+      "level": 42,
+      "minimum": 38,
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "unknown",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
+      "id": 94984,
+      "items": [
+        {
+          "itemID": 279854,
+          "name": "Twilight Initiate's Belt",
+          "quantity": 1,
+          "group": "choice",
+          "slot": 1
+        },
+        {
+          "itemID": 279855,
+          "name": "Torn Cultist Cloak",
+          "quantity": 1,
+          "group": "choice",
+          "slot": 2
+        }
+      ],
+      "itemState": "published",
+      "confirmation": "unconfirmed",
+      "title": "Tome of Twilight",
+      "level": 44,
+      "minimum": 39,
+      "itemGroupStates": {
+        "guaranteed": "unknown",
+        "choice": "published"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "published",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
+      "id": 94992,
+      "items": [],
+      "itemState": "unknown",
+      "confirmation": "unconfirmed",
+      "title": "Rescue Roundup",
+      "level": 38,
+      "minimum": 36,
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "unknown",
         "title": "recorded",
         "level": "recorded",
         "minimum": "recorded",
@@ -294531,6 +294884,32 @@
       "eligibilityUnknown": true,
       "fieldStates": {
         "items": "published",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
+      "id": 95122,
+      "items": [],
+      "itemState": "unknown",
+      "confirmation": "unconfirmed",
+      "title": "Unchecked Expansion",
+      "level": 44,
+      "minimum": 38,
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "unknown",
         "title": "recorded",
         "level": "recorded",
         "minimum": "recorded",
@@ -295360,6 +295739,32 @@
       }
     },
     {
+      "id": 95260,
+      "items": [],
+      "itemState": "unknown",
+      "confirmation": "unconfirmed",
+      "title": "Terrors From the Deep",
+      "level": 42,
+      "minimum": 38,
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "unknown",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
       "id": 95261,
       "items": [],
       "itemState": "unknown",
@@ -295374,6 +295779,44 @@
       "eligibilityUnknown": true,
       "fieldStates": {
         "items": "unknown",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
+      "id": 95267,
+      "items": [
+        {
+          "itemID": 274948,
+          "name": "Bottle of Powderfuse Port",
+          "quantity": 1,
+          "group": "guaranteed",
+          "slot": 1
+        }
+      ],
+      "itemState": "published",
+      "confirmation": "unconfirmed",
+      "title": "The Monster Surfaces",
+      "level": 42,
+      "minimum": 38,
+      "itemGroupStates": {
+        "guaranteed": "published",
+        "choice": "unknown"
+      },
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "published",
         "title": "recorded",
         "level": "recorded",
         "minimum": "recorded",
@@ -295419,6 +295862,84 @@
       "title": "Smuggler's Special",
       "level": 42,
       "minimum": 38,
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "unknown",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
+      "id": 95295,
+      "items": [],
+      "itemState": "unknown",
+      "confirmation": "unconfirmed",
+      "title": "I Know a Guy",
+      "level": 40,
+      "minimum": 36,
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "unknown",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
+      "id": 95296,
+      "items": [],
+      "itemState": "unknown",
+      "confirmation": "unconfirmed",
+      "title": "Shipping and Handling",
+      "level": 40,
+      "minimum": 36,
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "unknown",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
+      "id": 95312,
+      "items": [],
+      "itemState": "unknown",
+      "confirmation": "unconfirmed",
+      "title": "Coming to Collect",
+      "level": 40,
+      "minimum": 36,
       "recordedCategory": {
         "sourceZoneID": 16591,
         "name": "Riverglades"
@@ -296162,6 +296683,58 @@
       "eligibilityUnknown": true,
       "fieldStates": {
         "items": "unknown",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
+      "id": 95615,
+      "items": [
+        {
+          "itemID": 274918,
+          "name": "Warding Candle",
+          "quantity": 1,
+          "group": "guaranteed",
+          "slot": 1
+        },
+        {
+          "itemID": 274915,
+          "name": "Sacristan Band",
+          "quantity": 1,
+          "group": "choice",
+          "slot": 1
+        },
+        {
+          "itemID": 274916,
+          "name": "Verger Greaves",
+          "quantity": 1,
+          "group": "choice",
+          "slot": 2
+        }
+      ],
+      "itemState": "published",
+      "confirmation": "unconfirmed",
+      "title": "In Memoriam",
+      "level": 38,
+      "minimum": 36,
+      "itemGroupStates": {
+        "guaranteed": "published",
+        "choice": "published"
+      },
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "published",
         "title": "recorded",
         "level": "recorded",
         "minimum": "recorded",
@@ -297099,6 +297672,32 @@
       }
     },
     {
+      "id": 95792,
+      "items": [],
+      "itemState": "unknown",
+      "confirmation": "unconfirmed",
+      "title": "Clear 'em Out",
+      "level": 42,
+      "minimum": 36,
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "unknown",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
       "title": "Fallen in the Fen",
       "minimum": 24,
       "faction": "Alliance",
@@ -297767,6 +298366,51 @@
       }
     },
     {
+      "id": 95913,
+      "items": [
+        {
+          "itemID": 274931,
+          "name": "Fur-Lined Bracers",
+          "quantity": 1,
+          "group": "choice",
+          "slot": 1
+        },
+        {
+          "itemID": 274932,
+          "name": "Coyote Hide Wraps",
+          "quantity": 1,
+          "group": "choice",
+          "slot": 2
+        }
+      ],
+      "itemState": "published",
+      "confirmation": "unconfirmed",
+      "title": "Fit for a Princess",
+      "level": 38,
+      "minimum": 36,
+      "itemGroupStates": {
+        "guaranteed": "unknown",
+        "choice": "published"
+      },
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "published",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
       "id": 95934,
       "items": [],
       "itemState": "unknown",
@@ -297826,6 +298470,32 @@
       "title": "Fetch 'n' Fletch",
       "level": 38,
       "minimum": 36,
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "unknown",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
+      "id": 95961,
+      "items": [],
+      "itemState": "unknown",
+      "confirmation": "unconfirmed",
+      "title": "Stepped Out",
+      "level": 38,
+      "minimum": 36,
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
       "eligibilityUnknown": true,
       "fieldStates": {
         "items": "unknown",
@@ -298296,6 +298966,44 @@
       "eligibilityUnknown": true,
       "fieldStates": {
         "items": "unknown",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
+      "id": 96015,
+      "items": [
+        {
+          "itemID": 275028,
+          "name": "Twilight Mine Light",
+          "quantity": 1,
+          "group": "guaranteed",
+          "slot": 1
+        }
+      ],
+      "itemState": "published",
+      "confirmation": "unconfirmed",
+      "title": "A Miner Problem",
+      "level": 43,
+      "minimum": 38,
+      "itemGroupStates": {
+        "guaranteed": "published",
+        "choice": "unknown"
+      },
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "published",
         "title": "recorded",
         "level": "recorded",
         "minimum": "recorded",
@@ -299395,6 +300103,32 @@
       "itemState": "unknown",
       "confirmation": "unconfirmed",
       "title": "Wound Dressings",
+      "level": 40,
+      "minimum": 36,
+      "recordedCategory": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "eligibilityUnknown": true,
+      "fieldStates": {
+        "items": "unknown",
+        "title": "recorded",
+        "level": "recorded",
+        "minimum": "recorded",
+        "xp": "unknown",
+        "money": "unknown",
+        "reputation": "unknown",
+        "currencies": "unknown",
+        "givers": "unknown",
+        "coordinates": "unknown"
+      }
+    },
+    {
+      "id": 96084,
+      "items": [],
+      "itemState": "unknown",
+      "confirmation": "unconfirmed",
+      "title": "Something's in the Water",
       "level": 40,
       "minimum": 36,
       "recordedCategory": {
