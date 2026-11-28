@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": "quest-website-2026-11-27",
-  "reviewedAt": "2026-11-27T18:56:43.580322+00:00",
+  "revision": "quest-website-2026-11-28",
+  "reviewedAt": "2026-11-28T19:04:23.841085+00:00",
   "scope": "Cumulative exact-field website corrections and explicitly receipted additional identities. Original source receipts remain unchanged; each record names its own supporting receipts.",
-  "limitations": "Website-published evidence only: no native client files were read for this update. Source notes cite build 70425 saved records and build 70685 installed data; they do not establish current realm availability. Unapplied website candidates and absence-only discrepancies are not imported. November 4–6 published updates cite build 70790; The Ancient Hilt item name, stats, faction, zone and starter were unconfirmed in the initial snapshot. November 6 afternoon review identifies the Ancient Hilt item name and adds cached-template metadata observations. Direct native reward omissions or unresolved groups are not applied to complete published reward lists. November 7 observations cite build 70862. Recorded category corrections do not rewrite primary classifications or supply UiMap positions; record 1156 remains unconfirmed with unknown complete rewards. November 8 partial reward corrections record the choice group without asserting that unobserved guaranteed groups are empty. Native item stats remain client-owned. November 8 evening additions retain unknown choice groups alongside explicitly recorded guaranteed rewards; recorded Azshara categories come only from exact native rows, without coordinates, restrictions or availability inference. November 9 cached-only identity95951 remains unconfirmed with unknown rewards and recorded name/levels; cached empty slots do not establish empty rewards. Existing confirmation, restrictions, costs, primary categories and giver coordinates are retained. Crafted recipe outputs are not imported as quest reward associations. November 9 afternoon records three literal item-to-quest starter links only. Item names and item level/required level are not quest titles, quest levels or requirements. All three quest identities, rewards and current availability remain unconfirmed; no coordinates, restrictions, categories, stats or costs are inferred. November 10 adds only the literal starting-item association from item270301 to quest93521. Quest title, levels, requirements, rewards and current availability remain unknown. Companion, cooldown and icon details stay native-client-owned; their complete published source bytes are retained in the new source receipt without importing them as quest facts. November 11 reconciles explicitly observed native reward slots against retained older public records. Only separately guarded replacements change a previously published item identity or quantity; empty native groups do not remove rewards. Unobserved supplementary rune rewards remain recorded. Quest confirmation, current availability, restrictions and exchange costs are unchanged. November 12 records twelve explicit native reward-group refinements and nine exact cached quest metadata observations. Rows without individual observedAt remain byte-equivalent to the source and bind separately to its explicit snapshot envelope. Two earlier item-starter identities receive only independently observed quest titles and positive quest levels; their original starter receipts, unconfirmed availability and unknown rewards remain unchanged. No item-placeholder labels, costs, stats, restrictions, giver positions or availability are inferred. November 13 records two exact native choice-group corrections, three literal cached quest title/level observations and the separately receipted Duskwood category correction for quest95161. All original starter proofs, receipts, primary classifications, giver coordinates, costs, restrictions and availability uncertainty are preserved. A literal NYI/TXT title is recorded without promotion to a playable quest; empty native groups never establish complete empty rewards. November 15 corrects only quest8121 recorded minimum level from 60 to the exact native requiredLevel50. The full native row and separate snapshot envelope are retained unchanged; no per-row observation time, additional reward facts, restrictions, costs or current availability are inferred. November 22 records only the new exact cached identity97405 Noise Complaints, literal level44/minimum38, three separately receipted quantity-one choice items and Stranglethorn Vale Area33. Guaranteed rewards and current availability remain unknown; the original native row includes its own explicit observation time. No starter, faction, classes, races, prerequisites, UiMap point, costs or stats are inferred, and all previous quest rows and source receipts are retained. The November 22 evening native snapshot supplies 22 exact cached identities and eight nonempty groups with 14 direct item slots. Empty groups remain unknown. AreaIDs outside the registered category catalog remain in the original source receipt. Recipe outputs, item stats, costs, starter positions, restrictions and current availability are not inferred. The later build 71037 snapshot records additional facts for existing quest IDs: six minimum level changes, nine previously unknown titles/levels, six registered categories with no prior classification category and one exact guaranteed reward. Unknown direct groups, current availability, all original receipts, currency costs, starter associations and map coordinates are preserved. The native cache supplies no class, race, faction, component output or other inferred facts. The November 24 source adds 33 exact cached quest identities and 12 direct item slots across six quests. Empty groups remain unknown. Categories without a matching registered AreaID remain in the original receipt. Exact quest IDs are kept separate even when titles match. No current availability, class restrictions, starter attribution, coordinates, stats or costs are inferred. The November 26 native observation adds six exact cached quest IDs. Key Ingredients records Krol’dok Compound Key ×1 and Upstream Contamination records Superior Healing Potion ×3. Unobserved groups remain unknown. Krol’dok Stronghold is recorded in the original source receipt without a registered category projection. No current availability, starter, faction, class, position, cost or item stat is inferred. The November 27 native snapshot adds 27 exact cached quest IDs and 12 direct item slots across seven quests. Guaranteed and choice groups retain their exact quantities, with empty groups left unknown. Unregistered categories remain in the original receipt. No faction, class, current availability, starter, position, cost or item stat is inferred.",
+  "limitations": "Website-published evidence only: no native client files were read for this update. Source notes cite build 70425 saved records and build 70685 installed data; they do not establish current realm availability. Unapplied website candidates and absence-only discrepancies are not imported. November 4–6 published updates cite build 70790; The Ancient Hilt item name, stats, faction, zone and starter were unconfirmed in the initial snapshot. November 6 afternoon review identifies the Ancient Hilt item name and adds cached-template metadata observations. Direct native reward omissions or unresolved groups are not applied to complete published reward lists. November 7 observations cite build 70862. Recorded category corrections do not rewrite primary classifications or supply UiMap positions; record 1156 remains unconfirmed with unknown complete rewards. November 8 partial reward corrections record the choice group without asserting that unobserved guaranteed groups are empty. Native item stats remain client-owned. November 8 evening additions retain unknown choice groups alongside explicitly recorded guaranteed rewards; recorded Azshara categories come only from exact native rows, without coordinates, restrictions or availability inference. November 9 cached-only identity95951 remains unconfirmed with unknown rewards and recorded name/levels; cached empty slots do not establish empty rewards. Existing confirmation, restrictions, costs, primary categories and giver coordinates are retained. Crafted recipe outputs are not imported as quest reward associations. November 9 afternoon records three literal item-to-quest starter links only. Item names and item level/required level are not quest titles, quest levels or requirements. All three quest identities, rewards and current availability remain unconfirmed; no coordinates, restrictions, categories, stats or costs are inferred. November 10 adds only the literal starting-item association from item270301 to quest93521. Quest title, levels, requirements, rewards and current availability remain unknown. Companion, cooldown and icon details stay native-client-owned; their complete published source bytes are retained in the new source receipt without importing them as quest facts. November 11 reconciles explicitly observed native reward slots against retained older public records. Only separately guarded replacements change a previously published item identity or quantity; empty native groups do not remove rewards. Unobserved supplementary rune rewards remain recorded. Quest confirmation, current availability, restrictions and exchange costs are unchanged. November 12 records twelve explicit native reward-group refinements and nine exact cached quest metadata observations. Rows without individual observedAt remain byte-equivalent to the source and bind separately to its explicit snapshot envelope. Two earlier item-starter identities receive only independently observed quest titles and positive quest levels; their original starter receipts, unconfirmed availability and unknown rewards remain unchanged. No item-placeholder labels, costs, stats, restrictions, giver positions or availability are inferred. November 13 records two exact native choice-group corrections, three literal cached quest title/level observations and the separately receipted Duskwood category correction for quest95161. All original starter proofs, receipts, primary classifications, giver coordinates, costs, restrictions and availability uncertainty are preserved. A literal NYI/TXT title is recorded without promotion to a playable quest; empty native groups never establish complete empty rewards. November 15 corrects only quest8121 recorded minimum level from 60 to the exact native requiredLevel50. The full native row and separate snapshot envelope are retained unchanged; no per-row observation time, additional reward facts, restrictions, costs or current availability are inferred. November 22 records only the new exact cached identity97405 Noise Complaints, literal level44/minimum38, three separately receipted quantity-one choice items and Stranglethorn Vale Area33. Guaranteed rewards and current availability remain unknown; the original native row includes its own explicit observation time. No starter, faction, classes, races, prerequisites, UiMap point, costs or stats are inferred, and all previous quest rows and source receipts are retained. The November 22 evening native snapshot supplies 22 exact cached identities and eight nonempty groups with 14 direct item slots. Empty groups remain unknown. AreaIDs outside the registered category catalog remain in the original source receipt. Recipe outputs, item stats, costs, starter positions, restrictions and current availability are not inferred. The later build 71037 snapshot records additional facts for existing quest IDs: six minimum level changes, nine previously unknown titles/levels, six registered categories with no prior classification category and one exact guaranteed reward. Unknown direct groups, current availability, all original receipts, currency costs, starter associations and map coordinates are preserved. The native cache supplies no class, race, faction, component output or other inferred facts. The November 24 source adds 33 exact cached quest identities and 12 direct item slots across six quests. Empty groups remain unknown. Categories without a matching registered AreaID remain in the original receipt. Exact quest IDs are kept separate even when titles match. No current availability, class restrictions, starter attribution, coordinates, stats or costs are inferred. The November 26 native observation adds six exact cached quest IDs. Key Ingredients records Krol’dok Compound Key ×1 and Upstream Contamination records Superior Healing Potion ×3. Unobserved groups remain unknown. Krol’dok Stronghold is recorded in the original source receipt without a registered category projection. No current availability, starter, faction, class, position, cost or item stat is inferred. The November 27 native snapshot adds 27 exact cached quest IDs and 12 direct item slots across seven quests. Guaranteed and choice groups retain their exact quantities, with empty groups left unknown. Unregistered categories remain in the original receipt. No faction, class, current availability, starter, position, cost or item stat is inferred. The November 28 native snapshot adds 23 exact cached quest IDs and 16 direct item slots across eight quests. Guaranteed and choice groups retain their exact quantities, with empty groups left unknown. Unregistered categories remain in the original receipt. No faction, class, current availability, starter, position, cost or item stat is inferred.",
   "sources": {
     "quests": {
       "url": "https://quests.questionable.services/quests-data.js",
@@ -448,6 +448,18 @@
       "sha256": "45e11f56a6e43524e84d3a5c9850644e3f9784cd2405108672714ed360f3f9a1",
       "bytes": 2198259,
       "collectedAt": "2026-11-27T18:56:43.580322+00:00"
+    },
+    "changelogNovember28": {
+      "url": "https://quests.questionable.services/changelog",
+      "sha256": "394101dfdfb16a35703c2e7723f407bf4ec8c7305582ef0a6adacb56e230a7d0",
+      "bytes": 138992,
+      "collectedAt": "2026-11-28T19:04:23.739630+00:00"
+    },
+    "nativeCatalogNovember28": {
+      "url": "https://quests.questionable.services/native-quests.json",
+      "sha256": "80ea3b41f59bbaef540512d5daae55eac97f734dd05835cdd54e7e1bbb33d905",
+      "bytes": 2232414,
+      "collectedAt": "2026-11-28T19:04:23.841085+00:00"
     }
   },
   "records": [
@@ -7074,6 +7086,489 @@
         "payloadSha256": "e98086e808b17fdca94e91a6ae429d294cf756f98ee78bf1c63b107dbe670ba1"
       },
       "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 82084,
+        "title": "A Lesson in Literacy",
+        "level": 45,
+        "minimum": 42,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "53fa9f89f692f05b18d6197ce87eb4b55034a9b417e23a64d198d32737da5d32"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 94843,
+        "title": "From Seed to Sprout",
+        "level": 38,
+        "minimum": 36,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "89bef2ce4547b3fd710708571bc88feaffed3781b8afcf63fd1050a987112dd8"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 94888,
+        "title": "No Soldier Left Behind",
+        "level": 44,
+        "minimum": 38,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "c51fc63b266ed0f116e6045e7370972eb3557f45b7ca84f807f9c8699c98459c"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 94889,
+        "title": "Carving a Path",
+        "level": 44,
+        "minimum": 38,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "cbe73c1a67da0001eb0630418b3e7675ffdb38eb238a11473bf4094548825a03"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 94927,
+        "title": "Dunston Checks Out",
+        "level": 44,
+        "minimum": 38,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "5b568dd6de9b8cd80aa829b1a8018631ce81ca0a74249074c29f70e400dc9dbd"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 94928,
+        "title": "A Few Furs for Friz",
+        "level": 39,
+        "minimum": 36,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "e243560700f40bd349659c0d16f3c8f524bfc05c96bb9f67452c37b4a3f3c891"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 94963,
+        "title": "Biting the Hand",
+        "level": 40,
+        "minimum": 36,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "c9b6d2e61e7858c049f167e7aeacb8bbe9b4319531de3cb38b7bc8a892015986"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 94982,
+        "title": "Eye of Mugg",
+        "level": 45,
+        "minimum": 40,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "a97162fc18fb1d0a8ddb208c0b4f1b21f0816f4d445c45c404329f616f9e2c54"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 94983,
+        "title": "Twilight Mementos",
+        "level": 42,
+        "minimum": 38,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "4587c4532af1ea5ea26b14563807c1784c282d6e5a2b3efa42baa03b49170fda"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 94984,
+        "title": "Tome of Twilight",
+        "level": 44,
+        "minimum": 39,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "01fbee87199711232d7bcd9a8570535581a05f1787134201d8feb61cb3ae6b35"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 94992,
+        "title": "Rescue Roundup",
+        "level": 38,
+        "minimum": 36,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "23bec22c0672e0498495e899feca10d822769b33989bf535c639ad7d787e869c"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 95122,
+        "title": "Unchecked Expansion",
+        "level": 44,
+        "minimum": 38,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "4edde17bf1f8204bdc3905bdc30db06286d349c41c74032d05f0c8637f43d17b"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 95260,
+        "title": "Terrors From the Deep",
+        "level": 42,
+        "minimum": 38,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "227f09540b1593c5687f88750ecfc5f1ecb01d354d61151396cad5c9410f1da4"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 95267,
+        "title": "The Monster Surfaces",
+        "level": 42,
+        "minimum": 38,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "d2f70cb742fa2a13bdefa8172522670f698ccd7dfda95bf14940dd562819edaf"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 95295,
+        "title": "I Know a Guy",
+        "level": 40,
+        "minimum": 36,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "88c8cfa971f926970180471b72b127482962117b409788c0e8afa8336a714d8d"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 95296,
+        "title": "Shipping and Handling",
+        "level": 40,
+        "minimum": 36,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "59f218e469db069ef53cf63b256516b0d6d56cef281916f8a2dac45ff3621f34"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 95312,
+        "title": "Coming to Collect",
+        "level": 40,
+        "minimum": 36,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "767d7caf929996b73153debdfef3d21aeae87972c8dacc3486586b2ef1325e0d"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 95615,
+        "title": "In Memoriam",
+        "level": 38,
+        "minimum": 36,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "aa5f88a4322ef14415703a9e1e9097bd27957f99140fbde469b511ada212eb81"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 95792,
+        "title": "Clear 'em Out",
+        "level": 42,
+        "minimum": 36,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "031b9243242596cba220cf528a8179ae227a87abf87c4f3aa171e13e632fd778"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 95913,
+        "title": "Fit for a Princess",
+        "level": 38,
+        "minimum": 36,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "1d6c1b267ca239176f0fd91b928810f8e3d5eb0581bb71327cce1f311dcdc437"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 95961,
+        "title": "Stepped Out",
+        "level": 38,
+        "minimum": 36,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "b3d1fcfa953dd08fb92960dec51dbcb842d2eec5a73053af3c744616a809ab74"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 96015,
+        "title": "A Miner Problem",
+        "level": 43,
+        "minimum": 38,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "dca720d5299682a29525d78ce9536b1ad0144d5f066e33cf9bb82f1cef979d7a"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
+    },
+    {
+      "record": {
+        "id": 96084,
+        "title": "Something's in the Water",
+        "level": 40,
+        "minimum": 36,
+        "items": [],
+        "itemState": "unknown",
+        "confirmation": "unconfirmed"
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "3452ad18e235de1590ba94fba096892f358265aeec2fb6665c9ceea09e5f07b6"
+      },
+      "reason": "Record the exact cached quest identity, title and levels. Availability and complete rewards require native proof."
     }
   ],
   "categoryUpdates": [
@@ -8883,6 +9378,386 @@
         "build": 71139,
         "observedAt": "2026-11-27T09:01:41.541688+00:00",
         "payloadSha256": "75fbfcea5b4cee12f2037acdbe771227c4051b6a57c3dcbc0b2b7d6f3fd93020"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 94843,
+      "title": "From Seed to Sprout",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "89bef2ce4547b3fd710708571bc88feaffed3781b8afcf63fd1050a987112dd8"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 94888,
+      "title": "No Soldier Left Behind",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "c51fc63b266ed0f116e6045e7370972eb3557f45b7ca84f807f9c8699c98459c"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 94889,
+      "title": "Carving a Path",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "cbe73c1a67da0001eb0630418b3e7675ffdb38eb238a11473bf4094548825a03"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 94927,
+      "title": "Dunston Checks Out",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "5b568dd6de9b8cd80aa829b1a8018631ce81ca0a74249074c29f70e400dc9dbd"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 94928,
+      "title": "A Few Furs for Friz",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "e243560700f40bd349659c0d16f3c8f524bfc05c96bb9f67452c37b4a3f3c891"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 94963,
+      "title": "Biting the Hand",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "c9b6d2e61e7858c049f167e7aeacb8bbe9b4319531de3cb38b7bc8a892015986"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 94992,
+      "title": "Rescue Roundup",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "23bec22c0672e0498495e899feca10d822769b33989bf535c639ad7d787e869c"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 95122,
+      "title": "Unchecked Expansion",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "4edde17bf1f8204bdc3905bdc30db06286d349c41c74032d05f0c8637f43d17b"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 95260,
+      "title": "Terrors From the Deep",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "227f09540b1593c5687f88750ecfc5f1ecb01d354d61151396cad5c9410f1da4"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 95267,
+      "title": "The Monster Surfaces",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "d2f70cb742fa2a13bdefa8172522670f698ccd7dfda95bf14940dd562819edaf"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 95295,
+      "title": "I Know a Guy",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "88c8cfa971f926970180471b72b127482962117b409788c0e8afa8336a714d8d"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 95296,
+      "title": "Shipping and Handling",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "59f218e469db069ef53cf63b256516b0d6d56cef281916f8a2dac45ff3621f34"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 95312,
+      "title": "Coming to Collect",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "767d7caf929996b73153debdfef3d21aeae87972c8dacc3486586b2ef1325e0d"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 95615,
+      "title": "In Memoriam",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "aa5f88a4322ef14415703a9e1e9097bd27957f99140fbde469b511ada212eb81"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 95792,
+      "title": "Clear 'em Out",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "031b9243242596cba220cf528a8179ae227a87abf87c4f3aa171e13e632fd778"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 95913,
+      "title": "Fit for a Princess",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "1d6c1b267ca239176f0fd91b928810f8e3d5eb0581bb71327cce1f311dcdc437"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 95961,
+      "title": "Stepped Out",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "b3d1fcfa953dd08fb92960dec51dbcb842d2eec5a73053af3c744616a809ab74"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 96015,
+      "title": "A Miner Problem",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "dca720d5299682a29525d78ce9536b1ad0144d5f066e33cf9bb82f1cef979d7a"
+      },
+      "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
+    },
+    {
+      "id": 96084,
+      "title": "Something's in the Water",
+      "expected": null,
+      "changes": {
+        "sourceZoneID": 16591,
+        "name": "Riverglades"
+      },
+      "evidence": [
+        "changelogNovember28",
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "3452ad18e235de1590ba94fba096892f358265aeec2fb6665c9ceea09e5f07b6"
       },
       "reason": "Record the exact AreaID and category named by the native row and changelog. This category does not provide a map position."
     }
@@ -15143,6 +16018,559 @@
         "payloadSha256": "e98086e808b17fdca94e91a6ae429d294cf756f98ee78bf1c63b107dbe670ba1",
         "sourceBuild": 71139,
         "observedAt": "2026-11-27T09:01:41.541688+00:00"
+      },
+      "replacements": [],
+      "priorSource": null,
+      "reason": "Copy the exact observed direct reward slots. An empty group leaves its complete rewards unknown."
+    },
+    {
+      "id": 82084,
+      "title": "A Lesson in Literacy",
+      "expected": {
+        "items": [],
+        "itemState": "unknown",
+        "itemGroupStates": null
+      },
+      "changes": {
+        "items": [
+          {
+            "itemID": 221344,
+            "name": "Personal Spellbook",
+            "quantity": 1,
+            "group": "guaranteed",
+            "slot": 1
+          }
+        ],
+        "itemState": "published",
+        "itemGroupStates": {
+          "guaranteed": "published",
+          "choice": "unknown"
+        }
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "53fa9f89f692f05b18d6197ce87eb4b55034a9b417e23a64d198d32737da5d32"
+      },
+      "nativeRecord": {
+        "id": 82084,
+        "name": "A Lesson in Literacy",
+        "level": 45,
+        "requiredLevel": 42,
+        "categoryId": -161,
+        "categoryName": "Mage",
+        "inChart": false,
+        "guaranteed": [
+          {
+            "id": 221344,
+            "name": "Personal Spellbook",
+            "quantity": 1
+          }
+        ],
+        "choice": [],
+        "payloadSha256": "53fa9f89f692f05b18d6197ce87eb4b55034a9b417e23a64d198d32737da5d32",
+        "sourceBuild": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00"
+      },
+      "replacements": [],
+      "priorSource": null,
+      "reason": "Copy the exact observed direct reward slots. An empty group leaves its complete rewards unknown."
+    },
+    {
+      "id": 94927,
+      "title": "Dunston Checks Out",
+      "expected": {
+        "items": [],
+        "itemState": "unknown",
+        "itemGroupStates": null
+      },
+      "changes": {
+        "items": [
+          {
+            "itemID": 275025,
+            "name": "Dunston's Ogre Duster",
+            "quantity": 1,
+            "group": "choice",
+            "slot": 1
+          },
+          {
+            "itemID": 275023,
+            "name": "Bolder'ok Loincloth",
+            "quantity": 1,
+            "group": "choice",
+            "slot": 2
+          },
+          {
+            "itemID": 275021,
+            "name": "Prisoner Handwraps",
+            "quantity": 1,
+            "group": "choice",
+            "slot": 3
+          }
+        ],
+        "itemState": "published",
+        "itemGroupStates": {
+          "guaranteed": "unknown",
+          "choice": "published"
+        }
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "5b568dd6de9b8cd80aa829b1a8018631ce81ca0a74249074c29f70e400dc9dbd"
+      },
+      "nativeRecord": {
+        "id": 94927,
+        "name": "Dunston Checks Out",
+        "level": 44,
+        "requiredLevel": 38,
+        "categoryId": 16591,
+        "categoryName": "Riverglades",
+        "inChart": false,
+        "guaranteed": [],
+        "choice": [
+          {
+            "id": 275025,
+            "name": "Dunston's Ogre Duster",
+            "quantity": 1
+          },
+          {
+            "id": 275023,
+            "name": "Bolder'ok Loincloth",
+            "quantity": 1
+          },
+          {
+            "id": 275021,
+            "name": "Prisoner Handwraps",
+            "quantity": 1
+          }
+        ],
+        "payloadSha256": "5b568dd6de9b8cd80aa829b1a8018631ce81ca0a74249074c29f70e400dc9dbd",
+        "sourceBuild": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00"
+      },
+      "replacements": [],
+      "priorSource": null,
+      "reason": "Copy the exact observed direct reward slots. An empty group leaves its complete rewards unknown."
+    },
+    {
+      "id": 94982,
+      "title": "Eye of Mugg",
+      "expected": {
+        "items": [],
+        "itemState": "unknown",
+        "itemGroupStates": null
+      },
+      "changes": {
+        "items": [
+          {
+            "itemID": 279852,
+            "name": "Rock on Stick",
+            "quantity": 1,
+            "group": "choice",
+            "slot": 1
+          },
+          {
+            "itemID": 279853,
+            "name": "Stick No Rock",
+            "quantity": 1,
+            "group": "choice",
+            "slot": 2
+          },
+          {
+            "itemID": 279480,
+            "name": "Bigger Rock on Bigger Stick",
+            "quantity": 1,
+            "group": "choice",
+            "slot": 3
+          }
+        ],
+        "itemState": "published",
+        "itemGroupStates": {
+          "guaranteed": "unknown",
+          "choice": "published"
+        }
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "a97162fc18fb1d0a8ddb208c0b4f1b21f0816f4d445c45c404329f616f9e2c54"
+      },
+      "nativeRecord": {
+        "id": 94982,
+        "name": "Eye of Mugg",
+        "level": 45,
+        "requiredLevel": 40,
+        "categoryId": 16842,
+        "categoryName": "Krol'dok Stronghold",
+        "inChart": false,
+        "guaranteed": [],
+        "choice": [
+          {
+            "id": 279852,
+            "name": "Rock on Stick",
+            "quantity": 1
+          },
+          {
+            "id": 279853,
+            "name": "Stick No Rock",
+            "quantity": 1
+          },
+          {
+            "id": 279480,
+            "name": "Bigger Rock on Bigger Stick",
+            "quantity": 1
+          }
+        ],
+        "payloadSha256": "a97162fc18fb1d0a8ddb208c0b4f1b21f0816f4d445c45c404329f616f9e2c54",
+        "sourceBuild": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00"
+      },
+      "replacements": [],
+      "priorSource": null,
+      "reason": "Copy the exact observed direct reward slots. An empty group leaves its complete rewards unknown."
+    },
+    {
+      "id": 94984,
+      "title": "Tome of Twilight",
+      "expected": {
+        "items": [],
+        "itemState": "unknown",
+        "itemGroupStates": null
+      },
+      "changes": {
+        "items": [
+          {
+            "itemID": 279854,
+            "name": "Twilight Initiate's Belt",
+            "quantity": 1,
+            "group": "choice",
+            "slot": 1
+          },
+          {
+            "itemID": 279855,
+            "name": "Torn Cultist Cloak",
+            "quantity": 1,
+            "group": "choice",
+            "slot": 2
+          }
+        ],
+        "itemState": "published",
+        "itemGroupStates": {
+          "guaranteed": "unknown",
+          "choice": "published"
+        }
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "01fbee87199711232d7bcd9a8570535581a05f1787134201d8feb61cb3ae6b35"
+      },
+      "nativeRecord": {
+        "id": 94984,
+        "name": "Tome of Twilight",
+        "level": 44,
+        "requiredLevel": 39,
+        "categoryId": 16842,
+        "categoryName": "Krol'dok Stronghold",
+        "inChart": false,
+        "guaranteed": [],
+        "choice": [
+          {
+            "id": 279854,
+            "name": "Twilight Initiate's Belt",
+            "quantity": 1
+          },
+          {
+            "id": 279855,
+            "name": "Torn Cultist Cloak",
+            "quantity": 1
+          }
+        ],
+        "payloadSha256": "01fbee87199711232d7bcd9a8570535581a05f1787134201d8feb61cb3ae6b35",
+        "sourceBuild": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00"
+      },
+      "replacements": [],
+      "priorSource": null,
+      "reason": "Copy the exact observed direct reward slots. An empty group leaves its complete rewards unknown."
+    },
+    {
+      "id": 95267,
+      "title": "The Monster Surfaces",
+      "expected": {
+        "items": [],
+        "itemState": "unknown",
+        "itemGroupStates": null
+      },
+      "changes": {
+        "items": [
+          {
+            "itemID": 274948,
+            "name": "Bottle of Powderfuse Port",
+            "quantity": 1,
+            "group": "guaranteed",
+            "slot": 1
+          }
+        ],
+        "itemState": "published",
+        "itemGroupStates": {
+          "guaranteed": "published",
+          "choice": "unknown"
+        }
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "d2f70cb742fa2a13bdefa8172522670f698ccd7dfda95bf14940dd562819edaf"
+      },
+      "nativeRecord": {
+        "id": 95267,
+        "name": "The Monster Surfaces",
+        "level": 42,
+        "requiredLevel": 38,
+        "categoryId": 16591,
+        "categoryName": "Riverglades",
+        "inChart": false,
+        "guaranteed": [
+          {
+            "id": 274948,
+            "name": "Bottle of Powderfuse Port",
+            "quantity": 1
+          }
+        ],
+        "choice": [],
+        "payloadSha256": "d2f70cb742fa2a13bdefa8172522670f698ccd7dfda95bf14940dd562819edaf",
+        "sourceBuild": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00"
+      },
+      "replacements": [],
+      "priorSource": null,
+      "reason": "Copy the exact observed direct reward slots. An empty group leaves its complete rewards unknown."
+    },
+    {
+      "id": 95615,
+      "title": "In Memoriam",
+      "expected": {
+        "items": [],
+        "itemState": "unknown",
+        "itemGroupStates": null
+      },
+      "changes": {
+        "items": [
+          {
+            "itemID": 274918,
+            "name": "Warding Candle",
+            "quantity": 1,
+            "group": "guaranteed",
+            "slot": 1
+          },
+          {
+            "itemID": 274915,
+            "name": "Sacristan Band",
+            "quantity": 1,
+            "group": "choice",
+            "slot": 1
+          },
+          {
+            "itemID": 274916,
+            "name": "Verger Greaves",
+            "quantity": 1,
+            "group": "choice",
+            "slot": 2
+          }
+        ],
+        "itemState": "published",
+        "itemGroupStates": {
+          "guaranteed": "published",
+          "choice": "published"
+        }
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "aa5f88a4322ef14415703a9e1e9097bd27957f99140fbde469b511ada212eb81"
+      },
+      "nativeRecord": {
+        "id": 95615,
+        "name": "In Memoriam",
+        "level": 38,
+        "requiredLevel": 36,
+        "categoryId": 16591,
+        "categoryName": "Riverglades",
+        "inChart": false,
+        "guaranteed": [
+          {
+            "id": 274918,
+            "name": "Warding Candle",
+            "quantity": 1
+          }
+        ],
+        "choice": [
+          {
+            "id": 274915,
+            "name": "Sacristan Band",
+            "quantity": 1
+          },
+          {
+            "id": 274916,
+            "name": "Verger Greaves",
+            "quantity": 1
+          }
+        ],
+        "payloadSha256": "aa5f88a4322ef14415703a9e1e9097bd27957f99140fbde469b511ada212eb81",
+        "sourceBuild": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00"
+      },
+      "replacements": [],
+      "priorSource": null,
+      "reason": "Copy the exact observed direct reward slots. An empty group leaves its complete rewards unknown."
+    },
+    {
+      "id": 95913,
+      "title": "Fit for a Princess",
+      "expected": {
+        "items": [],
+        "itemState": "unknown",
+        "itemGroupStates": null
+      },
+      "changes": {
+        "items": [
+          {
+            "itemID": 274931,
+            "name": "Fur-Lined Bracers",
+            "quantity": 1,
+            "group": "choice",
+            "slot": 1
+          },
+          {
+            "itemID": 274932,
+            "name": "Coyote Hide Wraps",
+            "quantity": 1,
+            "group": "choice",
+            "slot": 2
+          }
+        ],
+        "itemState": "published",
+        "itemGroupStates": {
+          "guaranteed": "unknown",
+          "choice": "published"
+        }
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "1d6c1b267ca239176f0fd91b928810f8e3d5eb0581bb71327cce1f311dcdc437"
+      },
+      "nativeRecord": {
+        "id": 95913,
+        "name": "Fit for a Princess",
+        "level": 38,
+        "requiredLevel": 36,
+        "categoryId": 16591,
+        "categoryName": "Riverglades",
+        "inChart": false,
+        "guaranteed": [],
+        "choice": [
+          {
+            "id": 274931,
+            "name": "Fur-Lined Bracers",
+            "quantity": 1
+          },
+          {
+            "id": 274932,
+            "name": "Coyote Hide Wraps",
+            "quantity": 1
+          }
+        ],
+        "payloadSha256": "1d6c1b267ca239176f0fd91b928810f8e3d5eb0581bb71327cce1f311dcdc437",
+        "sourceBuild": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00"
+      },
+      "replacements": [],
+      "priorSource": null,
+      "reason": "Copy the exact observed direct reward slots. An empty group leaves its complete rewards unknown."
+    },
+    {
+      "id": 96015,
+      "title": "A Miner Problem",
+      "expected": {
+        "items": [],
+        "itemState": "unknown",
+        "itemGroupStates": null
+      },
+      "changes": {
+        "items": [
+          {
+            "itemID": 275028,
+            "name": "Twilight Mine Light",
+            "quantity": 1,
+            "group": "guaranteed",
+            "slot": 1
+          }
+        ],
+        "itemState": "published",
+        "itemGroupStates": {
+          "guaranteed": "published",
+          "choice": "unknown"
+        }
+      },
+      "evidence": [
+        "nativeCatalogNovember28"
+      ],
+      "nativeObservation": {
+        "source": "nativeCatalogNovember28",
+        "build": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00",
+        "payloadSha256": "dca720d5299682a29525d78ce9536b1ad0144d5f066e33cf9bb82f1cef979d7a"
+      },
+      "nativeRecord": {
+        "id": 96015,
+        "name": "A Miner Problem",
+        "level": 43,
+        "requiredLevel": 38,
+        "categoryId": 16591,
+        "categoryName": "Riverglades",
+        "inChart": false,
+        "guaranteed": [
+          {
+            "id": 275028,
+            "name": "Twilight Mine Light",
+            "quantity": 1
+          }
+        ],
+        "choice": [],
+        "payloadSha256": "dca720d5299682a29525d78ce9536b1ad0144d5f066e33cf9bb82f1cef979d7a",
+        "sourceBuild": 71139,
+        "observedAt": "2026-11-28T08:57:02.604838+00:00"
       },
       "replacements": [],
       "priorSource": null,

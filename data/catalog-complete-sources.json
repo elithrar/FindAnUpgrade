@@ -44,7 +44,7 @@
     },
     "reviewed": {
       "path": "data/catalog-reviewed-updates.json",
-      "sha256": "220fd923d601684019d0ddd6778bdf48e7aa01626a533ab2ecef0210564848e6"
+      "sha256": "d4eec14665808c8575145e41e54dcaf002cd12ecd8b6f2e4cc8cb43ed8c6b4fc"
     },
     "starterRoles": {
       "path": "data/catalog-starter-roles.json",

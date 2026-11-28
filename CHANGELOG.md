@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.35
+
+- Record 23 quests observed in Forever build 71139, including 19 Riverglades quests.
+- Record 16 item rewards across eight quests, including the guaranteed Warding Candle and two reward choices for In Memoriam.
+- Keep unobserved rewards and current quest availability unconfirmed.
+
 ## 0.1.34
 
 - Record 27 quests observed in Forever build 71139, including 22 Riverglades quests.
