@@ -107,9 +107,9 @@ def validate(root=ROOT):
     upstream = addon / "Libs/SomethingNeedDoing"
     pin = json.loads((upstream / "UPSTREAM.json").read_text())
     assert (
-        pin["tag"] == "v0.5.4"
-        and pin["version"] == "0.5.4"
-        and pin["commit"] == "c4510dedd22d0c68f090c525357d422b32dac815"
+        pin["tag"] == "v0.6.2"
+        and pin["version"] == "0.6.2"
+        and pin["commit"] == "dd74f734fa8152057ba517e54c6484b5406799d1"
     )
     assert set(pin["sha256"]) == {
         "Core.lua",

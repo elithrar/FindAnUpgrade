@@ -5,6 +5,7 @@ local function layout(self)
 end
 function Methods:IsForbidden() return self.forbidden == true end
 function Methods:IsShown() return self.shown end
+function Methods:IsVisible() return self:IsShown() and (not self.parent or self.parent:IsVisible()) end
 function Methods:SetParent(parent) self.parent=parent end
 function Methods:HasFocus() return self.focused==true end
 function Methods:GetVertexColor() if self.colorSecret then return W.secret, 1, 1, 1 end; return unpack(self.color or {1,1,1,1}) end
@@ -103,10 +104,12 @@ function Methods:GetText() return self.text or "" end
 function Methods:GetCenter() return self.x or 200,self.y or 200 end
 function Methods:SetDefaultText(value) self.defaultText=value end
 function Methods:SetupMenu(fn) self.menuGenerator=fn end
+function Methods:GetMenuDescription() return self.menu end
 function Methods:GenerateMenu()
     self.menuGenerations=(self.menuGenerations or 0)+1
     local root={entries={}}
     function root:SetScrollMode(height) self.scrollHeight=height end
+    function root:AddMenuAcquiredCallback(fn)self.acquired=fn end
     function root:AddMenuReleasedCallback(fn)self.release=fn end
     function root:CreateTitle(label)self.titles=self.titles or {};self.titles[#self.titles+1]=label;return {}end
     function root:CreateRadio(label,checked,choose,value)
@@ -142,6 +145,7 @@ function Methods:SetCheckedTexture(texture)self.checkedTexture=texture end
 function Methods:SetDisabledCheckedTexture(texture)self.disabledCheckedTexture=texture end
 function Methods:SetChecked(v) self.checked = v end
 function Methods:GetChecked() return self.checked end
+function Methods:GetValue() return self.value end
 function Methods:SetValue(v) self.value = v; self:Fire("OnValueChanged", v) end
 function Methods:SetBackdropColor(...) self.backdropColor = {...} end
 function Methods:SetBackdropBorderColor(...) self.border = {...} end
