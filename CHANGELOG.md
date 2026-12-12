@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.36
+
+- Update the bundled SomethingNeedDoing library to 0.6.2. An open options panel now restores its controls when the game interface reappears.
+- Refresh the Python build tools and GitHub Actions used to check and package the addon.
+
 ## 0.1.35
 
 - Record 23 quests observed in Forever build 71139, including 19 Riverglades quests.
