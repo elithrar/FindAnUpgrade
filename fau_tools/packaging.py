@@ -106,12 +106,13 @@ def validate(root=ROOT):
         )
     upstream = addon / "Libs/SomethingNeedDoing"
     pin = json.loads((upstream / "UPSTREAM.json").read_text())
-    assert (
-        pin["tag"] == "v0.6.2"
-        and pin["version"] == "0.6.2"
-        and pin["commit"] == "dd74f734fa8152057ba517e54c6484b5406799d1"
-    )
-    assert set(pin["sha256"]) == {
+    if (
+        pin["tag"] != "v0.6.2"
+        or pin["version"] != "0.6.2"
+        or pin["commit"] != "dd74f734fa8152057ba517e54c6484b5406799d1"
+    ):
+        raise ValueError("Unexpected SomethingNeedDoing version or commit")
+    if set(pin["sha256"]) != {
         "Core.lua",
         "Diagnostics.lua",
         "Scope.lua",
@@ -120,11 +121,11 @@ def validate(root=ROOT):
         "UI.lua",
         "Options.lua",
         "LICENSE",
-    }
+    }:
+        raise ValueError("Unexpected SomethingNeedDoing file inventory")
     for name, checksum in pin["sha256"].items():
-        assert hashlib.sha256((upstream / name).read_bytes()).hexdigest() == checksum, (
-            name
-        )
+        if digest((upstream / name).read_bytes()) != checksum:
+            raise ValueError(f"SomethingNeedDoing checksum mismatch: {name}")
     toc = (addon / "FindAnUpgrade.toc").read_text(encoding="utf-8")
     metadata = {}
     for line in toc.splitlines():

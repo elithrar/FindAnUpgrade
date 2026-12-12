@@ -2,7 +2,7 @@
 
 ## 0.1.36
 
-- Update the bundled SomethingNeedDoing library to 0.6.2. An open options panel now restores its controls when the game interface reappears.
+- Update SomethingNeedDoing to 0.6.2 to avoid conflicts with slash commands already registered in chat.
 - Refresh the Python build tools and GitHub Actions used to check and package the addon.
 
 ## 0.1.35

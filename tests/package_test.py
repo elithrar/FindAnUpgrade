@@ -1,6 +1,7 @@
 import json
 import shutil
 import subprocess
+import sys
 import tempfile
 import unittest
 import zipfile
@@ -21,6 +22,25 @@ class PackageTest(unittest.TestCase):
             destination.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(file, destination)
         self.version = package.validate(self.root)
+
+    def test_optimized_packaging_rejects_changed_library_bytes(self):
+        library = self.root / "FindAnUpgrade/Libs/SomethingNeedDoing/Core.lua"
+        library.write_bytes(library.read_bytes() + b"\n-- unexpected change\n")
+        result = subprocess.run(
+            [
+                sys.executable,
+                "-O",
+                "-c",
+                "from pathlib import Path; import sys; "
+                "from fau_tools.packaging import validate; validate(Path(sys.argv[1]))",
+                str(self.root),
+            ],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+        )
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("SomethingNeedDoing checksum mismatch: Core.lua", result.stderr)
 
     def test_candidate_is_reproducible_and_payload_exact(self):
         first = package.build(self.root, self.root / "out1")

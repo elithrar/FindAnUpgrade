@@ -147,6 +147,21 @@ test("SND slash collisions retain the other owner and still initialize the addon
     SLASH_OTHER1=nil;SlashCmdList.OTHER=nil
 end)
 
+-- A command can already be in chat's dispatch table without a SLASH_* alias.
+test("SND respects an imported chat command while keeping the other alias usable",function()
+    local N=W.Reset();local other=function()end
+    local previous=hash_SlashCmdList
+    hash_SlashCmdList={["/FAU"]=other}
+    W.Event("ADDON_LOADED","FindAnUpgrade")
+    assert(N.Core.ready and not SlashCmdList.FINDANUPGRADE_SND_FAU and not SLASH_FINDANUPGRADE_SND_FAU1)
+    local messages=#W.messages
+    SlashCmdList.FINDANUPGRADE_SND_FINDANUPGRADE("status")
+    assert(#W.messages==messages+1)
+    W.Event("PLAYER_LOGOUT")
+    assert(hash_SlashCmdList["/FAU"]==other)
+    hash_SlashCmdList=previous
+end)
+
 -- A failed multi-hook attach must leave no live partial subscriber and retry once.
 test("SND quest hooks recover atomically and stop after logout",function()
     local N=W.Reset();local nativeHook=hooksecurefunc
