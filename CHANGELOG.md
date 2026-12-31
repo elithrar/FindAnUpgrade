@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.37
+
+Dependency update: updated lupa to 2.9, ruff to 0.17.8, uv to 0.14.0.
+
 ## 0.1.36
 
 - Update SomethingNeedDoing to 0.6.2 to avoid conflicts with slash commands already registered in chat.
