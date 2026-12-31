@@ -1,18 +1,18 @@
 [project]
 name = "findanupgrade-tooling"
-version = "0.1.36"
+version = "0.1.37"
 description = "Repository-local supporting tools for FindAnUpgrade"
 requires-python = ">=3.15,<3.16"
-dependencies = ["lupa==2.8"]
+dependencies = ["lupa==2.9"]
 
 [dependency-groups]
 dev = [
-    "ruff==0.17.7",
+    "ruff==0.17.8",
 ]
 
 [tool.uv]
 package = false
-required-version = "==0.13.14"
+required-version = "==0.14.0"
 # Lupa's isolated source build on Python 3.15 x64.
 build-constraint-dependencies = [
     "cython==3.3.2",
@@ -22,7 +22,7 @@ build-constraint-dependencies = [
 ]
 
 [tool.ruff]
-required-version = "==0.17.7"
+required-version = "==0.17.8"
 target-version = "py315"
 line-length = 88
 extend-exclude = [".work", "dist"]
